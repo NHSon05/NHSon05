@@ -40,14 +40,26 @@
 ### 🔧 My Stack & Tools
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=cs,ts,nextjs,astro&perline=8" />
+  <!-- Languages & Frontend -->
+  <img src="https://skillicons.dev/icons?i=cs,ts,py,nextjs,astro&perline=8" />
   <br/>
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,nestjs,mongodb,supabase,firebase&perline=10" />
+
+  <!-- Backend, Database & API -->
+  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,nestjs,fastapi,graphql,mongodb,supabase,firebase&perline=10" />
   <br/>
-<img src="https://skillicons.dev/icons?i=git,github,docker,figma,aws,gcp,githubactions&perline=8" />
-  <br><br>
+
+  <!-- DevOps, Cloud & Design -->
+  <img src="https://skillicons.dev/icons?i=git,github,docker,figma,aws,gcp,githubactions&perline=8" />
+  <br/><br/>
+
+  <!-- Message Broker & Automation -->
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+  <br/><br/>
+
+  <!-- IDE & AI Coding Tools -->
   <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white"/>
   <img src="https://img.shields.io/badge/Antigravity-20232A?style=for-the-badge&logo=rocket&logoColor=white"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white"/> 
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white"/>
 </div>
