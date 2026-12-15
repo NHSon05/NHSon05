@@ -45,7 +45,7 @@
   <br/>
 
   <!-- Backend, Database & API -->
-  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,nestjs,fastapi,graphql,mongodb,supabase,firebase&perline=10" />
+  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,nestjs,fastapi,graphql,mongodb,redis,supabase,firebase&perline=10" />
   <br/>
 
   <!-- DevOps, Cloud & Design -->
